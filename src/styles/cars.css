@@ -1,0 +1,59 @@
+.cars-page {
+  background: #020617;
+  min-height: 100vh;
+  padding: 120px 80px;
+  color: white;
+}
+
+/* PAGE TITLE */
+
+.cars-page h1 {
+  font-size: clamp(26px, 4vw, 36px);
+  margin-bottom: 40px;
+}
+
+/* GRID */
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media (max-width: 1200px) {
+  .cars-page {
+    padding: 110px 60px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .cars-page {
+    padding: 100px 40px;
+  }
+
+  .cars-grid {
+    gap: 25px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .cars-page {
+    padding: 90px 20px;
+  }
+
+  .cars-grid {
+    gap: 20px;
+  }
+}

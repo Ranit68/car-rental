@@ -1,0 +1,146 @@
+.reviews {
+  background: linear-gradient(120deg, #020617, #0f172a);
+  padding: 100px 80px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* =========================
+   LEFT
+========================= */
+
+.reviews-left {
+  width: 50%;
+}
+
+.reviews-left h2 {
+  font-size: clamp(26px, 4vw, 34px);
+  margin-bottom: 15px;
+}
+
+.desc {
+  color: #94a3b8;
+  margin-bottom: 30px;
+  max-width: 520px;
+  font-size: 15px;
+}
+
+.quote {
+  font-size: clamp(16px, 2.5vw, 18px);
+  line-height: 1.7;
+  margin-bottom: 30px;
+  color: #e5e7eb;
+}
+
+.review-user strong {
+  display: block;
+  font-size: 18px;
+}
+
+.review-user span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* =========================
+   ARROWS
+========================= */
+
+.review-arrows {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.review-arrows button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #334155;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.review-arrows button:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+/* =========================
+   RIGHT
+========================= */
+
+.reviews-right {
+  width: 50%;
+}
+
+.reviews-right img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+  filter: drop-shadow(0 40px 60px rgba(0,0,0,0.7));
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media (max-width: 1200px) {
+  .reviews {
+    padding: 90px 60px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .reviews {
+    flex-direction: column;
+    text-align: center;
+    padding: 80px 40px;
+  }
+
+  .reviews-left,
+  .reviews-right {
+    width: 100%;
+  }
+
+  .desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .review-arrows {
+    justify-content: center;
+  }
+
+  .reviews-right img {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .reviews {
+    padding: 70px 20px;
+  }
+
+  .quote {
+    font-size: 15px;
+  }
+
+  .reviews-right img {
+    max-width: 100%;
+  }
+}

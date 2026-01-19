@@ -1,0 +1,113 @@
+.car-card2 {
+  background: #0f172a;
+  border-radius: 20px;
+  padding: 22px;
+  position: relative;
+  border: 1px solid #1e293b;
+  transition: 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* HOVER */
+
+.car-card2:hover {
+  transform: translateY(-8px);
+  border-color: #2563eb;
+}
+
+/* IMAGE */
+
+.car-card2 img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* FEATURED BADGE */
+
+.featured-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #2563eb;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+  font-weight: 500;
+}
+
+/* TEXT */
+
+.car-card2 h3 {
+  margin: 15px 0 6px;
+  font-size: 18px;
+}
+
+.car-card2 p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* BUTTON */
+
+.car-card2 button {
+  margin-top: auto;
+  width: 100%;
+  background: #2563eb;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.car-card2 button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .car-card2 img {
+    height: 170px;
+  }
+
+  .car-card2 h3 {
+    font-size: 17px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .car-card2 {
+    padding: 18px;
+  }
+
+  .car-card2 img {
+    height: 160px;
+  }
+
+  .car-card2 h3 {
+    font-size: 16px;
+  }
+
+  .car-card2 p {
+    font-size: 13px;
+  }
+
+  .car-card2 button {
+    padding: 14px;
+    font-size: 15px;
+  }
+}

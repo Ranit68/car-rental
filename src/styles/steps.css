@@ -1,0 +1,131 @@
+.steps {
+  background: #020617;
+  padding: 100px 80px;
+  color: white;
+  text-align: center;
+}
+
+.steps h2 {
+  font-size: clamp(24px, 4vw, 32px);
+  margin-bottom: 60px;
+  font-weight: 600;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.step {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  padding: 50px 30px;
+  border-radius: 20px;
+  border: 1px solid #1e293b;
+  transition: 0.4s ease;
+}
+
+.step:hover {
+  transform: translateY(-8px);
+  border-color: #2563eb;
+}
+
+.step h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.step p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================
+   ICON
+========================= */
+
+.step-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #2563eb;
+  transition: 0.3s ease;
+}
+
+.step:hover .step-icon {
+  background: #2563eb;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media (max-width: 1200px) {
+  .steps {
+    padding: 90px 60px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .steps {
+    padding: 80px 40px;
+  }
+
+  .step-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .steps {
+    padding: 70px 20px;
+  }
+
+  .step-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .step {
+    padding: 40px 25px;
+  }
+
+  .step-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+  }
+
+  .step h3 {
+    font-size: 18px;
+  }
+
+  .step p {
+    font-size: 13px;
+  }
+}
